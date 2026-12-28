@@ -14,7 +14,7 @@ The project was developed in **Unreal Engine 5 using C++ and Blueprints**.
 ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-5.7-0e1128?logo=unrealengine&logoColor=white)
 ![C++ and Blueprints](https://img.shields.io/badge/C++_%26_Blueprints-00599C?logo=cplusplus&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
-![Latest build](https://img.shields.io/badge/Latest_build-v1.0.0-brightgreen)
+![Latest build](https://img.shields.io/badge/Latest_build-v1.0.1-brightgreen)
 
 ---
 
@@ -100,7 +100,7 @@ The project was developed in **Unreal Engine 5 using C++ and Blueprints**.
 
 ### Playing the game
 
-The game runs on **Windows 11 (64-bit)**.  
+The game runs on **Windows 11 (64-bit)**.
 
 1. Download the game from [**GitHub Releases**](https://github.com/Lesiiaa/EnglishTravels/releases)
 2. Extract the downloaded ZIP archive
