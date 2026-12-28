@@ -130,11 +130,25 @@ bool UQuizSubsystem::BuildQuiz(FName SetId, bool bOnlyDiscovered, FName Category
             CurrentWord.EnglishText
         );
 
+        //pick two different random words as the wrong answers
+        int32 FirstWrongIndex = WordIndex;
+        int32 SecondWrongIndex = WordIndex;
+
+        while (FirstWrongIndex == WordIndex)
+        {
+            FirstWrongIndex = FMath::RandRange(0, QuizWords.Num() - 1);
+        }
+
+        while (SecondWrongIndex == WordIndex || SecondWrongIndex == FirstWrongIndex)
+        {
+            SecondWrongIndex = FMath::RandRange(0, QuizWords.Num() - 1);
+        }
+
         TArray<FText> Answers;
 
         Answers.Add(CurrentWord.PolishText);
-        Answers.Add(QuizWords[(WordIndex + 1) % QuizWords.Num()].PolishText);
-        Answers.Add(QuizWords[(WordIndex + 2) % QuizWords.Num()].PolishText);
+        Answers.Add(QuizWords[FirstWrongIndex].PolishText);
+        Answers.Add(QuizWords[SecondWrongIndex].PolishText);
 
         const FText CorrectAnswer = Answers[0];
 
